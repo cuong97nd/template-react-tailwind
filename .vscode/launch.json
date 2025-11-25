@@ -1,0 +1,22 @@
+{
+  // Cho phép chạy/debug Vite trực tiếp từ VS Code Run and Debug.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node-terminal",
+      "request": "launch",
+      "name": "Chạy dự án",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "BROWSER": "none"
+      },
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "Local:\\s+(https?://\\S+)",
+        "uriFormat": "%s"
+      }
+    }
+  ]
+}
+
